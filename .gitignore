@@ -12,3 +12,4 @@
 # Gradle files
 build/
 .gradle/
+/src/main/resources-generated/
